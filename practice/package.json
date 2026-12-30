@@ -1,5 +1,5 @@
 {
-  "name": "rag-agent-00-starter",
+  "name": "rag-agent-02-documents-to-chunks",
   "private": true,
   "version": "1.0.0",
   "type": "module",

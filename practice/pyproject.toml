@@ -1,7 +1,7 @@
 [project]
-name = "rag-agent-00-starter"
+name = "rag-agent-02-documents-to-chunks"
 version = "1.0.0"
-description = "Week 9 starter: a chat page and an assistant that knows nothing about the company"
+description = "Week 9, lecture 2: the documents are read and cut into chunks"
 requires-python = ">=3.14"
 dependencies = [
     "fastapi[standard]>=0.168.1",
