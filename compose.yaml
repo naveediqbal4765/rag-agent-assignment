@@ -1,0 +1,16 @@
+# The database: Postgres 18 with pgvector, which adds a column type for
+# embeddings. Port 5433, so it doesn't clash with another Postgres on 5432.
+services:
+  db:
+    image: pgvector/pgvector:pg18
+    container_name: rag-db
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: rag
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - rag-data:/var/lib/postgresql
+
+volumes:
+  rag-data:
