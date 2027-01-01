@@ -1791,7 +1791,7 @@ wheels = [
 ]
 
 [[package]]
-name = "rag-agent-02-documents-to-chunks"
+name = "rag-agent-05-answers-with-sources"
 version = "1.0.0"
 source = { virtual = "." }
 dependencies = [

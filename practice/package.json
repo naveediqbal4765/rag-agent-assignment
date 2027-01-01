@@ -1,5 +1,5 @@
 {
-  "name": "rag-agent-02-documents-to-chunks",
+  "name": "rag-agent-05-answers-with-sources",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -12,9 +12,7 @@
     "dev:web": "vite",
     "build": "vite build",
     "test": "uv run pytest",
-    "ingest": "uv run python server/ingest.py",
-    "eval:search": "uv run python -m evals.search_eval",
-    "eval:answers": "uv run python -m evals.answers_eval"
+    "ingest": "uv run python server/ingest.py"
   },
   "dependencies": {
     "react": "^19.3.1",
